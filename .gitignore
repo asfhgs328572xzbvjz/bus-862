@@ -1,0 +1,5 @@
+# local-only files
+.claude/
+start-862.cmd
+# operator's route map image (copyrighted, not used by the app)
+*.webp
